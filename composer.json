@@ -1,0 +1,63 @@
+{
+    "name": "praxo/praxo-cms",
+    "description": "A modern, extensible, drag-and-drop CMS built for developers and creators.",
+    "type": "project",
+    "license": "MIT",
+    "homepage": "https://github.com/praxo/praxo-cms",
+    "keywords": [
+        "cms",
+        "php",
+        "modular",
+        "plugin",
+        "headless",
+        "drag-and-drop",
+        "page-builder"
+    ],
+    "authors": [
+        {
+            "name": "Praxo CMS Contributors",
+            "homepage": "https://github.com/praxo/praxo-cms/graphs/contributors"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/praxo/praxo-cms/issues",
+        "source": "https://github.com/praxo/praxo-cms"
+    },
+    "require": {
+        "php": ">=8.3"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Praxo\\App\\": "app/",
+            "Praxo\\Core\\": "app/Core/",
+            "Praxo\\Support\\": "app/Support/"
+        },
+        "files": [
+            "app/Helpers/functions.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Praxo\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true,
+        "preferred-install": "dist"
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test:coverage": "phpunit --coverage-html coverage"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "0.x-dev"
+        }
+    }
+}
